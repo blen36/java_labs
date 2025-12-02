@@ -1,29 +1,46 @@
-### IntelliJ IDEA ###
+﻿
+# =========================
+# Java specific
+# =========================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
+*.iws
+*.ipr
+*.ids
 
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
+# =========================  
+# Gradle
+# =========================
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
+# =========================
+# Maven
+# =========================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
 
-### VS Code ###
-.vscode/
-
-### Mac OS ###
+# =========================
+# OS
+# =========================
 .DS_Store
+Thumbs.db
+
+# =========================
+# Lab-specific ignores
+# =========================
+# Если в lab_2/.gitignore есть свои правила, они будут работать
+# только для папки lab_2
